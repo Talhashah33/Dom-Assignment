@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Functions</title>
+    <link rel="stylesheet" href="function.css">
+        
+</head>
+<body>
+    <h1>JavaScript Functions</h1>
+    
+    <div class="function-container">
+        <h2>1. addTwoNumbers</h2>
+        <p>Function that takes two numbers and returns their sum.</p>
+        <div class="test-case">addTwoNumbers(5, 3): <span id="test1"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>2. subtractNumbers</h2>
+        <p>Function that takes two numbers and returns the result of the first number minus the second.</p>
+        <div class="test-case">subtractNumbers(10, 4): <span id="test2"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>3. multiplyNumbers</h2>
+        <p>Function that multiplies two numbers and returns the result.</p>
+        <div class="test-case">multiplyNumbers(7, 6): <span id="test3"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>4. divideNumbers</h2>
+        <p>Function that takes two numbers and returns the result of dividing the first by the second.</p>
+        <div class="test-case">divideNumbers(15, 3): <span id="test4"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>5. getRemainder</h2>
+        <p>Function that takes two numbers and returns the remainder when the first number is divided by the second.</p>
+        <div class="test-case">getRemainder(10, 3): <span id="test5"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>6. isPositive</h2>
+        <p>Function that checks if a number is positive. If it is, return "Positive", otherwise return "Not Positive".</p>
+        <div class="test-case">isPositive(5): <span id="test6a"></span></div>
+        <div class="test-case">isPositive(-3): <span id="test6b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>7. isNegative</h2>
+        <p>Function that checks if a number is negative. If it is, return "Negative", else return "Not Negative".</p>
+        <div class="test-case">isNegative(-2): <span id="test7a"></span></div>
+        <div class="test-case">isNegative(4): <span id="test7b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>8. checkEven</h2>
+        <p>Function that takes a number and returns "Even" if the number is even, otherwise "Odd".</p>
+        <div class="test-case">checkEven(8): <span id="test8a"></span></div>
+        <div class="test-case">checkEven(7): <span id="test8b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>9. isEqual</h2>
+        <p>Function that takes two numbers and returns "Equal" if they are the same, otherwise "Not Equal".</p>
+        <div class="test-case">isEqual(5, 5): <span id="test9a"></span></div>
+        <div class="test-case">isEqual(5, 6): <span id="test9b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>10. compareNumbers</h2>
+        <p>Function that returns "Greater" if the first number is greater than the second, else return "Smaller".</p>
+        <div class="test-case">compareNumbers(10, 5): <span id="test10a"></span></div>
+        <div class="test-case">compareNumbers(3, 7): <span id="test10b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>11. getFullName</h2>
+        <p>Function that takes a first name and last name, and returns the full name.</p>
+        <div class="test-case">getFullName("John", "Doe"): <span id="test11"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>12. getGrade</h2>
+        <p>Function that takes a number (0–100) and returns "Pass" if the score is 40 or more, "Fail" if it is less than 40.</p>
+        <div class="test-case">getGrade(75): <span id="test12a"></span></div>
+        <div class="test-case">getGrade(35): <span id="test12b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>13. isTeenager</h2>
+        <p>Function that takes an age and returns "Teenager" if the age is between 13 and 19, otherwise return "Not a Teenager".</p>
+        <div class="test-case">isTeenager(15): <span id="test13a"></span></div>
+        <div class="test-case">isTeenager(25): <span id="test13b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>14. greetUser</h2>
+        <p>Function that takes a name and returns a greeting like "Hello, Ahmed!".</p>
+        <div class="test-case">greetUser("Ahmed"): <span id="test14"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>15. isEligibleToVote</h2>
+        <p>Function that takes age and returns "Eligible" if age is 18 or above, otherwise "Not Eligible".</p>
+        <div class="test-case">isEligibleToVote(20): <span id="test15a"></span></div>
+        <div class="test-case">isEligibleToVote(16): <span id="test15b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>16. findAbsoluteValue</h2>
+        <p>Function that returns the absolute value of a number (no Math.abs, use if-else only).</p>
+        <div class="test-case">findAbsoluteValue(5): <span id="test16a"></span></div>
+        <div class="test-case">findAbsoluteValue(-8): <span id="test16b"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>17. checkTemperature</h2>
+        <p>Function that takes a temperature and returns "Hot" if above 30, "Cold" if below 10, "Normal" otherwise.</p>
+        <div class="test-case">checkTemperature(35): <span id="test17a"></span></div>
+        <div class="test-case">checkTemperature(5): <span id="test17b"></span></div>
+        <div class="test-case">checkTemperature(20): <span id="test17c"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>18. getTriangleType</h2>
+        <p>Function that takes 3 sides and returns "Equilateral" if all are equal, "Isosceles" if any two are equal, "Scalene" if all are different.</p>
+        <div class="test-case">getTriangleType(5, 5, 5): <span id="test18a"></span></div>
+        <div class="test-case">getTriangleType(5, 5, 3): <span id="test18b"></span></div>
+        <div class="test-case">getTriangleType(4, 5, 6): <span id="test18c"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>19. calculateDiscountedPrice</h2>
+        <p>Function that takes a price and discount percentage, and returns the discounted price.</p>
+        <div class="test-case">calculateDiscountedPrice(100, 20): <span id="test19"></span></div>
+    </div>
+
+    <div class="function-container">
+        <h2>20. isPasswordValid</h2>
+        <p>Function that takes a password and checks if its length is 8 characters or more. Return "Valid Password" or "Too Short".</p>
+        <div class="test-case">isPasswordValid("password123"): <span id="test20a"></span></div>
+        <div class="test-case">isPasswordValid("pass"): <span id="test20b"></span></div>
+    </div>
+
+
+
+    <script src="function.js"></script>
+    </body>
+</html>
